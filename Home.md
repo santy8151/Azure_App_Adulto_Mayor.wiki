@@ -31,18 +31,10 @@ Esta aplicación está diseñada para mejorar la calidad de vida de los adultos 
 ## 🔧 Tecnologías utilizadas
 
 - **Backend:** Java 17 con Spring Boot  
-- **Base de datos:** Azure SQL / Cosmos DB  
+- **Base de datos:** Azure SQL   
 - **Frontend:** Flutter o React Native (móvil)  
 - **Autenticación:** Azure Active Directory B2C (opcional)  
-- **CI/CD:** GitHub Actions + Azure DevOps  
+- **CI/CD:** Java Pruebas Unitarias + Azure DevOps  
 - **Control de versiones:** Git
 
----
 
-## 🚀 Cómo desplegar el backend en Azure
-
-### 1. Clona el proyecto
-
-```bash
-git clone https://github.com/tu-usuario/adulto-mayor-java-azure.git
-cd adulto-mayor-java-azure
